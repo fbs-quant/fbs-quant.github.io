@@ -1,2 +1,22 @@
-# fbs-quant.github.io
-Quantitative Finance &amp; Python Modeling Portfolio
+# 个人学术与量化建模主页 | fbs-quant
+
+经管大四（保研） | 研究兴趣：**资产定价、量化交易策略、计量经济学与金融工程**
+
+本站点用于持续记录与展示个人在 **Python 金融建模** 方面的学习与工程实践，所有模型均提供完整的数学推导、可复现代码与可视化分析报告。
+
+---
+
+### 金融建模与量化项目索引
+
+| 项目名称 | 核心金融理论与方法 | 核心库 | 报告与代码 |
+| :--- | :--- | :--- | :--- |
+| **01. 欧式期权定价与希腊字母引擎** | Black-Scholes 解析解、时间价值分解、Delta/Gamma 敏感度分析 | `NumPy` `SciPy` `Matplotlib` | [查看模型报告](models/01_bs_option_pricing.ipynb) |
+| **02. 股票双均线趋势策略回测** | 向量化信号生成、交易滑点建模、夏普比率与最大回撤评估 | `Pandas` `Matplotlib` | *开发中* |
+
+---
+
+### 联系方式
+* **GitHub**: [@fbs-quant](https://github.com/fbs-quant)
+* **Email**: 15601189893@163.com
+
+  
